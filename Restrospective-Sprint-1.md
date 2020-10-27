@@ -22,7 +22,7 @@
 
 ## Carlos
 ##### Que problemas hemos tenido:
-- El equipo ha tenido problemas con el PHP.
+- El equipo ha tenido problemas con el PHP seleccion de niveles.
 - La estimación de las tareas.
 
 ##### Que hemos echo bien:
@@ -30,3 +30,4 @@
 
 ##### Que queremos mejorar:
 - La mejora de la optimització.
+- Mejorar optimització de las horas de las Specificaciones.
