@@ -15,7 +15,7 @@
 - La estimación de las tareas.
 
 ##### Que hemos echo bien:
- - Presentar el proyecto con el maximo de spects.
+ - Presentar el proyecto con el maximo de spects y la mejor calidad posible.
 
 ##### Que queremos mejorar:
 - La mejora de la optimització.
@@ -26,7 +26,7 @@
 - La estimación de las tareas.
 
 ##### Que hemos echo bien:
- - Presentar el proyecto con el maximo de spects.
+ - Presentar el proyecto con el maximo de spects y la mejor calidad posible.
 
 ##### Que queremos mejorar:
 - La mejora de la optimització.
