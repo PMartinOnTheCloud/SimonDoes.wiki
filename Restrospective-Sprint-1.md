@@ -6,8 +6,8 @@
  - Presentar el proyecto con el maximo de spects.
 ##### Que queremos mejorar:
 - Distribución de la carga de trabajo.
-- Mejorar Conocimientos Php y JavaScript.
-- Mejorar estimación de las tareas de los Sprint.
+- Conocimientos Php y JavaScript.
+- Estimación de las tareas de los Sprint.
 
 ## Pablo
 ##### Que problemas hemos tenido:
@@ -18,7 +18,7 @@
  - Presentar el proyecto con el maximo de spects y la mejor calidad posible.
 
 ##### Que queremos mejorar:
-- La mejora de la optimització.
+- La optimització.
 
 ## Carlos
 ##### Que problemas hemos tenido:
@@ -29,5 +29,5 @@
  - Presentar el proyecto con el maximo de spects y la mejor calidad posible.
 
 ##### Que queremos mejorar:
-- La mejora de la optimització.
-- Mejorar optimització de las horas de las Specificaciones.
+- La optimització.
+- Optimitzación de las horas de las Specificaciones.
