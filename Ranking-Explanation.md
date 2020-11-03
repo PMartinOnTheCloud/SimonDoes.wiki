@@ -2,6 +2,7 @@
 
 We have decided that the mechanics of our Ranking be:
 
+All levels score the same amount of points.
 ## Time:
 
 ## Win:
