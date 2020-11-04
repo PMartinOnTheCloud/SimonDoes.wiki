@@ -21,6 +21,6 @@ These two formulas are applied on each level:
 * Score upon Losing = -20 points
 
 ## Disclamer
-The time is not applied, so instead we will use these formulas:
+The time is not fully applied, so instead we will use these formulas:
 * Score upon Winning = +100 points
 * Score upon Losing = -20 points
