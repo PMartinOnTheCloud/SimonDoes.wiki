@@ -19,6 +19,7 @@ If you press 'Try Again' when you won, the score on the previous level will not 
 
 # GameOver
 -20 points.
+* A player score cannot be negative numbers, so instead the score will be 0
 
 # Formula
 These two formulas are applied on each level:
