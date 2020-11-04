@@ -17,3 +17,10 @@
 - El apartado de puntuacion y la estructuracion del codigo.
 
 ## Carlos
+##### Que problemas he tenido:
+- El ordenar un array multidimensional para hacer el ranking.
+##### Que hemos echo bien:
+- Nos hemos organizado bastante bien.
+##### Que queremos mejorar:
+- Cumplir todas las specs posibles.
+
