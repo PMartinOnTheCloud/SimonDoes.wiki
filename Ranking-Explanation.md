@@ -1,4 +1,12 @@
 ## Ranking Mechanics:
+
+Simon Does is a visual memory game time based, with a point of accuracy.
+
+We have decided that the mechanics of our Ranking would be:
+- The tries
+- Time
+
+
 # Levels
 All levels score the same amount of points.
 
