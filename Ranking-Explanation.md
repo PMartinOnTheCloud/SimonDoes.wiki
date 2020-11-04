@@ -1,21 +1,21 @@
-# Ranking Mechanics:
+## Ranking Mechanics:
 
 We have decided that the mechanics of our Ranking be:
 
 # Levels
 All levels score the same amount of points.
 
-## Time:
+# Time:
 Each decisecond, the counter will increase by 1.
 
-## Win:
+# Win:
 100 points.
 If you press 'Try Again' when you won, the score on the previous level will not count.
 
-## GameOver:
+# GameOver:
 -20 points.
 
-## Formula
+# Formula
 These two formulas are applied on each level:
 Score upon Winning = +100 points - (Time/2)
 Score upon Losing = -20 points
