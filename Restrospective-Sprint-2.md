@@ -12,7 +12,7 @@
 ##### Que problemas he tenido:
 - Implementar un timer al apartado de puntuacion.
 ##### Que hemos echo bien:
-- Las hotkeys son bastante intuitivas.
+- El diseño de las hotkeys esta bien distribuido de manera intuitiva.
 ##### Que queremos mejorar:
 - El apartado de puntuacion y la estructuracion del codigo.
 
