@@ -17,10 +17,10 @@ If you press 'Try Again' when you won, the score on the previous level will not 
 
 # Formula
 These two formulas are applied on each level:
-Score upon Winning = +100 points - (Time/2)
-Score upon Losing = -20 points
+* Score upon Winning = +100 points - (Time/2)
+* Score upon Losing = -20 points
 
 ## Disclamer
 The time is not applied, so instead we will use these formulas:
-Score upon Winning = +100 points
-Score upon Losing = -20 points
+* Score upon Winning = +100 points
+* Score upon Losing = -20 points
