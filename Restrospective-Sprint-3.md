@@ -16,6 +16,15 @@
 
 ## Carlos
 ##### Que problemas he tenido:
+- No hemos conseguido llegar a la ultima spect.
+- El sistema de niveles nos ha complicado una buena parte del programa hasta que lo hemos solucionado.
+- Pensabamos que teníamos más conocimientos de los que realmente teníamos y ha llevado mucho tiempo consolidarlos y hacer el testing de los mismos, así como muchos problemas intermedios.
+- Desde un inicio no nos hemos llevado bien con la plataforma github. 
 ##### Que hemos echo bien:
+- Apoyarnos como grupo en las distintas tareas para definir correctamente lo que buscabamos.
+- El testing del programa ha sido una buena praxis y creemos haber minimizado al maximo varios problemas.
+- Hemos podido consolidar mejor el diseño de lo que buscabamos.
+- Considero que hemos tomado buenas decisiones de cara a la realidad del proyecto.
 ##### Que queremos mejorar:
+- Mejorar los conocimientos JavaScript y PHP.
 
