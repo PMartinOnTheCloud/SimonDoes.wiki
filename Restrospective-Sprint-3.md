@@ -1,8 +1,11 @@
 ## Adrian
 ##### Que problemas he tenido:
+- No hemos conseguido llegar a la ultima spect.
 - He tenido problemas con el audio Javascript y el responsive CSS.
 - La estimación de las tareas.
+- Pensábamos que teníamos más conocimientos de las materias.
 ##### Que hemos echo bien:
+- Ayudarnos como grupo en las distintas tareas.
 - Presentar el proyecto con el máximo de spects posibles.
 - Los efectos de sonido son temática Arcade y el modo daltónico los colores están bien seleccionados.
 ##### Que queremos mejorar:
