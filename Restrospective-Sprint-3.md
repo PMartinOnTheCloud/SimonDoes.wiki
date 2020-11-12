@@ -13,9 +13,15 @@
 - Estimación de las tareas de los siguientes Proyectos.
 
 ## Pablo
-##### Que problemas he tenido:
-##### Que hemos echo bien:
-##### Que queremos mejorar:
+##### Que problemas he tenido: 
+- Implementacion y compatibilidad del modo supervivencia.
+- Hacer el responsive del to_play.php
+##### Que hemos echo bien: 
+- La resolucion de los problemas de los anteriores sprints.
+- El diseño de la mayoria de las pàginas.
+##### Que queremos mejorar: 
+- La optimizacion y estruturacion de la logica a la hora de resolver un problema.
+- Conocimientos de CSS.
 
 ## Carlos
 ##### Que problemas he tenido:
